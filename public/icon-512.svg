@@ -1,0 +1,51 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="102" fill="#3E3356"/>
+
+  <!-- Trophy: scale 1.024, centered with 51.2px side padding -->
+  <g transform="translate(50, 0) scale(1.024)">
+    <!-- Sparkle stars -->
+    <g fill="#FFFFFF">
+      <polygon points="60,80 65,90 75,95 65,100 60,110 55,100 45,95 55,90"/>
+      <polygon points="320,90 325,100 335,105 325,110 320,120 315,110 305,105 315,100"/>
+      <polygon points="90,250 95,260 105,265 95,270 90,280 85,270 75,265 85,260"/>
+      <polygon points="300,280 305,290 315,295 305,300 300,310 295,300 285,295 295,290"/>
+      <polygon points="200,60 204,68 212,72 204,76 200,84 196,76 188,72 196,68"/>
+    </g>
+
+    <!-- Blue ribbon -->
+    <path d="M110 200 Q200 300 290 200 L290 260 Q200 350 110 260 Z" fill="#2F8EDB"/>
+
+    <!-- Ribbon tails -->
+    <path d="M110 260 L135 310 L95 310 Z" fill="#2F8EDB"/>
+    <path d="M290 260 L305 310 L265 310 Z" fill="#2F8EDB"/>
+
+    <!-- Trophy body -->
+    <path d="M120 120 Q200 80 280 120 L260 250 Q200 290 140 250 Z" fill="#F5B81F"/>
+
+    <!-- Trophy edge shading -->
+    <path d="M260 120 L280 120 L260 250 L240 260 Z" fill="#E39B13"/>
+
+    <!-- Shine -->
+    <path d="M155 120 Q170 200 150 260" stroke="#FFF2B0" stroke-width="14" fill="none" opacity="0.7"/>
+
+    <!-- Handles -->
+    <path d="M120 140 Q50 150 80 220 Q110 250 140 210" fill="none" stroke="#E39B13" stroke-width="12" stroke-linecap="round"/>
+    <path d="M280 140 Q350 150 320 220 Q290 250 260 210" fill="none" stroke="#E39B13" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Center star -->
+    <polygon points="200,150 210,180 240,180 215,200 225,230 200,210 175,230 185,200 160,180 190,180" fill="#E57E1F"/>
+
+    <!-- Stem -->
+    <rect x="180" y="260" width="40" height="55" rx="6" fill="#F5B81F"/>
+
+    <!-- Base top -->
+    <rect x="150" y="310" width="100" height="20" rx="6" fill="#6B2E1A"/>
+
+    <!-- Base -->
+    <rect x="140" y="330" width="120" height="60" rx="10" fill="#5A2414"/>
+
+    <!-- Name plate -->
+    <rect x="165" y="350" width="70" height="25" rx="4" fill="#F5B81F"/>
+  </g>
+</svg>
